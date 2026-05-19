@@ -77,3 +77,5 @@ public:
             cout << "\nQueue is empty\n";
             return;
         }
+
+        cout << "\nElement in queue are.... \n";
