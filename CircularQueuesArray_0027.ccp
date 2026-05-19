@@ -103,3 +103,13 @@ public:
                 FRONT_Position++;
             }
             cout << endl;
+        }
+    }
+};
+
+int main()
+{
+    Queues q;
+    char ch;
+
+    while (true)
